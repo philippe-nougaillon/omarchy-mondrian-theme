@@ -35,6 +35,18 @@ omarchy theme bg next
 
 ## Screenshots & Wallpapers
 
+### Live Desktop — `cliamp` & Console
+
+`cliamp` running side-by-side next to an open `foot` terminal with `fastfetch`, showing the bold 3px lampblack active border, 0px orthogonal corners, and warm gesso surface over the gallery wallpaper:
+
+![cliamp and Console on Mondrian](screenshots/desktop-cliamp-console.png)
+
+### De Stijl `btop` & Omarchy Menu
+
+| Four-Pane Primary `btop` (`btop.theme`) | Omarchy Menu (`shell.toml`) |
+| :---: | :---: |
+| ![De Stijl btop](screenshots/desktop-btop.png) | ![Omarchy Menu](screenshots/desktop-menu.png) |
+
 ### Included Wallpapers
 
 Three curated high-resolution compositions ship in [`backgrounds/`](backgrounds/):
