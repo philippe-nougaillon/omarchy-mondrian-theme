@@ -1,0 +1,38 @@
+# Mondrian — Authentic De Stijl / Neo-Plasticism light theme
+# Warm gesso canvas, lampblack grid lines, and restrained primary pigments
+# (cobalt blue, vermilion red, cadmium ochre) tuned for high contrast.
+
+mode = "light"
+
+accent = "#134b8a"
+selection = "#d6e2f0"
+muted = "#7c7970"
+
+background = "#f4f1ea"
+dark_background = "#e9e5dc"
+darker_background = "#dcd7cc"
+lighter_background = "#e6e2d8"
+
+foreground = "#111111"
+dark_foreground = "#68665f"
+light_foreground = "#363532"
+bright_foreground = "#000000"
+
+hyprland_active_border = "#111111"
+hyprland_inactive_border = "rgba(1111114d)"
+
+red = "#c82219"
+yellow = "#a37000"
+orange = "#c4520c"
+green = "#236b3c"
+cyan = "#166878"
+blue = "#134b8a"
+magenta = "#8f2454"
+brown = "#6b4220"
+
+bright_red = "#dc2f24"
+bright_yellow = "#b57d00"
+bright_green = "#2d804a"
+bright_cyan = "#1d7d8f"
+bright_blue = "#1d5fa8"
+bright_magenta = "#a82e64"

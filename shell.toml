@@ -1,0 +1,147 @@
+# Mondrian — Authentic De Stijl Omarchy shell chrome
+# Crisp 3px lampblack frames on warm gesso canvas with purposeful primary accents:
+#   Cobalt Blue (#134b8a)   -> selection, focus, active typing
+#   Vermilion Red (#c82219) -> alerts, errors, active bar indicators
+#   Cadmium Yellow (#d49b00)-> notification countdown progress
+
+[bar]
+background       = "#f4f1ea"
+background-alpha = 1.0
+text             = "#111111"
+active           = "#c82219"
+scale-with-font  = true
+size-horizontal  = 26
+size-vertical    = 28
+
+[hyprland]
+active-border            = "#111111"
+active-border-width      = 3
+active-border-foreground = "#111111"
+
+[controls]
+normal-color        = "#111111"
+normal-fill-alpha   = 0.03
+normal-border       = "#111111"
+normal-border-width = 1
+normal-border-alpha = 0.55
+
+hover-cursor-color        = "#134b8a"
+hover-cursor-fill-alpha   = 0.10
+hover-cursor-border       = "#134b8a"
+hover-cursor-border-width = 2
+hover-cursor-border-alpha = 0.85
+
+focus-color        = "#134b8a"
+focus-fill-alpha   = 0.10
+focus-border       = "#134b8a"
+focus-border-width = 2
+focus-border-alpha = 1.0
+
+selected-color        = "#134b8a"
+selected-fill-alpha   = 0.14
+selected-border       = "#134b8a"
+selected-border-width = "0 0 0 3"
+selected-border-alpha = 1.0
+
+pressed-fill-alpha   = 0.22
+selection-fill-alpha = 0.35
+
+[spacing]
+scale = 1.0
+scale-with-font = true
+
+[font]
+base-size = 12
+
+[popups]
+background       = "#f4f1ea"
+background-alpha = 1.0
+text             = "#111111"
+border           = "#111111"
+border-alpha     = 1.0
+border-width     = 3
+
+[tooltip]
+background       = "#f4f1ea"
+background-alpha = 1.0
+text             = "#111111"
+border           = "#111111"
+border-alpha     = 1.0
+border-width     = 2
+
+[notifications]
+background       = "#f4f1ea"
+background-alpha = 1.0
+text             = "#111111"
+border           = "#111111"
+border-alpha     = 1.0
+border-width     = 3
+countdown        = "#d49b00"
+
+[launcher]
+background                = "#f4f1ea"
+background-alpha          = 1.0
+text                      = "#111111"
+border                    = "#111111"
+border-alpha              = 1.0
+border-width              = 3
+scrim                     = "#111111"
+scrim-alpha               = 0.25
+selected-background       = "#134b8a"
+selected-background-alpha = 0.12
+selected-text             = "#134b8a"
+selected-border           = "#134b8a"
+selected-border-alpha     = 1.0
+selected-border-width     = "0 0 0 4"
+
+[menu]
+background                = "#f4f1ea"
+background-alpha          = 1.0
+text                      = "#111111"
+border                    = "#111111"
+border-alpha              = 1.0
+border-width              = 3
+scrim                     = "#111111"
+scrim-alpha               = 0.25
+selected-background       = "#134b8a"
+selected-background-alpha = 0.12
+selected-text             = "#134b8a"
+selected-border           = "#134b8a"
+selected-border-alpha     = 1.0
+selected-border-width     = "0 0 0 4"
+
+[polkit]
+background       = "#f4f1ea"
+background-alpha = 1.0
+text             = "#111111"
+text-error       = "#c82219"
+border           = "#111111"
+border-error     = "#c82219"
+border-alpha     = 1.0
+border-width     = 3
+scrim            = "#111111"
+scrim-alpha      = 0.30
+accent           = "#134b8a"
+
+[lock]
+background       = "#f4f1ea"
+background-alpha = 0.96
+text             = "#111111"
+placeholder      = "#68665f"
+text-error       = "#c82219"
+border           = "#111111"
+border-active    = "#134b8a"
+border-error     = "#c82219"
+border-alpha     = 1.0
+border-width     = 3
+selection        = "#134b8a"
+selection-alpha  = 0.35
+
+[image-picker]
+text                    = "#111111"
+selected-border         = "#111111"
+selected-border-alpha   = 1.0
+selected-border-width   = 3
+unselected-border       = "#111111"
+unselected-border-alpha = 0.35
+unselected-border-width = 1
