@@ -53,13 +53,13 @@ Three curated high-resolution compositions ship in [`backgrounds/`](backgrounds/
 
 ![Included Mondrian Wallpapers](screenshots/wallpapers.jpg)
 
-1. **`1-composition-gallery.png`** (`2560×1600`) — Default desktop canvas with a calm open cream center and primary color blocks framing the perimeter.
-2. **`2-composition-primary.png`** (`2560×1600`) — Statement De Stijl composition anchored by a bold vermilion square and balanced primary planes.
-3. **`3-composition-a-oil-canvas.jpg`** (`5633×2414`) — High-resolution museum scan of Piet Mondrian's *Grande Composizione A* (1919–1920, Public Domain) with authentic oil brushwork and craquelure.
+1. **`1-composition-gallery.webp`** (`2560×1600`) — Default desktop canvas with a calm open cream center and primary color blocks framing the perimeter.
+2. **`2-composition-primary.webp`** (`2560×1600`) — Statement De Stijl composition anchored by a bold vermilion square and balanced primary planes.
+3. **`3-composition-a-oil-canvas.webp`** (`3840×1646`) — High-resolution museum scan of Piet Mondrian's *Grande Composizione A* (1919–1920, Public Domain) with authentic oil brushwork and craquelure.
 
 ### Additional Desktop Previews
 
-| Primary Statement (`2-composition-primary.png`) | Museum Oil Canvas (`3-composition-a-oil-canvas.jpg`) |
+| Primary Statement (`2-composition-primary.webp`) | Museum Oil Canvas (`3-composition-a-oil-canvas.webp`) |
 | :---: | :---: |
 | ![Primary Composition Preview](screenshots/preview-primary.png) | ![Oil Canvas Composition Preview](screenshots/preview-oil-canvas.png) |
 
@@ -70,7 +70,7 @@ Three curated high-resolution compositions ship in [`backgrounds/`](backgrounds/
 - **[`colors.toml`](colors.toml)** — Complete light-mode palette used by Omarchy to generate matching themes for Foot, Alacritty, Kitty, Ghostty, Neovim, VS Code, Helix, Chromium, Obsidian, Qt, keyboard backlight, and Hyprland window borders.
 - **[`shell.toml`](shell.toml)** — Authentic De Stijl Omarchy shell styling: opaque warm-canvas bar, 3px lampblack frames on popups/notifications/menus/launcher/polkit/lock screen, 4px cobalt left-stripe row selection, vermilion alerts, and cadmium yellow notification countdowns.
 - **[`btop.theme`](btop.theme)** — Four-pane De Stijl `btop` layout framing CPU (red), Memory (ochre yellow), Network (cobalt blue), and Processes (lampblack) with solid black grid dividers.
-- **[`backgrounds/`](backgrounds/)** — Three high-resolution wallpapers (`2560×1600` and `5633×2414`).
+- **[`backgrounds/`](backgrounds/)** — Three high-resolution wallpapers (`2560×1600` and `3840×1646`).
 
 ---
 
@@ -140,4 +140,4 @@ hl.config({
 ## License & Credits
 
 - Theme configuration and documentation are released under the [MIT License](LICENSE).
-- `3-composition-a-oil-canvas.jpg` features Piet Mondrian's *Grande Composizione A* (1919–1920), which is in the Public Domain.
+- `3-composition-a-oil-canvas.webp` features Piet Mondrian's *Grande Composizione A* (1919–1920), which is in the Public Domain.
